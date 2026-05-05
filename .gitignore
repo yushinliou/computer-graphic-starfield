@@ -1,0 +1,23 @@
+# Build output
+build/
+project/
+
+# Compiled binaries
+*.o
+*.a
+*.dylib
+*.so
+*.exe
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install_manifest.txt
+
+# Screenshots
+*.bmp
+
+# macOS
+.DS_Store
